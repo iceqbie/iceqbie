@@ -23,6 +23,7 @@ and on running it well on real hardware.
 
 ### Latest posts
 <!-- posts:start -->
+- 2026-12-31 · [Looking back on 2026, and my goals for 2027](https://note.com/iceqbie/n/n2cb301227d16) (in Japanese)
 - 2026-12-10 · [Space cybersecurity hands-on workshop report | FlatSat-Workshop](https://zenn.dev/iceqbie/articles/space-cybersecurity-flatsat-2026) (in Japanese)
 - 2026-10-03 · [How do you teach a vague kind of thinking? — AstroCamp 2026](https://zenn.dev/iceqbie/articles/astrocamp-2026) (in Japanese)
 <!-- posts:end -->
